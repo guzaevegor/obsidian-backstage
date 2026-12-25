@@ -1,0 +1,9 @@
+{
+  "id": "checkbox-archive",
+  "name": "Архив галочек",
+  "version": "0.1.0",
+  "minAppVersion": "1.5.0",
+  "description": "Закрытая задача через 5 секунд уходит в раздел «## Архив» той же заметки. Пока идёт отсчёт, её можно вернуть.",
+  "author": "local",
+  "isDesktopOnly": false
+}

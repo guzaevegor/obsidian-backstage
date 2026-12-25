@@ -1,0 +1,12 @@
+{
+  "liveSync": true,
+  "encrypt": true,
+  "syncOnStart": false,
+  "periodicReplication": false,
+  "syncMaxSizeInMB": 50,
+  "syncInternalFiles": true,
+  "syncInternalFilesTargetPatterns": "^\\.obsidian(?:/|$)",
+  "syncInternalFilesIgnorePatterns": "\\/node_modules\\/, \\/obsidian-livesync\\/, \\/handnote\\/journal\\/, \\/handnote\\/backups\\/, (^|\\/)\\.git(\\/|$), ^\\.obsidian\\/workspace(-mobile)?\\.json$",
+  "usePluginSync": false,
+  "usePluginSyncV2": true
+}
